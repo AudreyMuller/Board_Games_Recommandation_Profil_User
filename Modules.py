@@ -29,9 +29,8 @@ TOP_thematic_rank = int(os.getenv("TOP_thematic_rank"))
 TOP_wargame_rank = int(os.getenv("TOP_wargame_rank"))
 
 
-def get_bgg_csv_filtered():
-    #%% READ BGG CSV
-    df_rank = pd.read_csv(r"data\boardgames_ranks.csv",sep=',')
+def get_bgg_csv_filtered(df_rank):
+    
 
     # delete expansion rows
     df_rank = df_rank[df_rank['is_expansion']!=1]
